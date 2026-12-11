@@ -1,0 +1,29 @@
+# Workflow
+# should have a name
+name: Hello
+
+#when the workflow to run
+on: 
+  push: 
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main  
+# Jobs
+# should be inside the workflow
+jobs:
+  say-hello:
+    runs-on: ubuntu-22.04
+    
+# Steps
+# should be inside the jobs
+    steps:
+      - name: say hello to all
+        run: echo "Hello everyone"
+
+      - name: setup gradle
+        uses: gradle/actions/setup-gradle@v4
+
+# actions  
+# should be inside the steps

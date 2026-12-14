@@ -3,4 +3,5 @@
 3rd commit on feature to test rebase
 #now testing merge conflicts---
 
-##Testing fresh merge conflicts- here
+Testing fresh merge conflicts
+
